@@ -8,4 +8,7 @@
 /* Profile portrait */
 .portrait-placeholder.has-photo{background:none}
 .portrait-placeholder.has-photo::before,.portrait-placeholder.has-photo::after{display:none}
-.profile-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 26%;border-radius:7px}
+.profile-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 34%;border-radius:7px}
+
+
+@media(max-width:620px){.hero-visual{margin:16px 0 0;transform:none;width:100%;overflow:hidden}}
